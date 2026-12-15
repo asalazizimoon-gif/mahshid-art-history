@@ -25,8 +25,9 @@ export function HomePage() {
     return () => window.clearInterval(timer);
   }, [slidePaused]);
 
-  const activeSlide = HERO_SLIDES[slideIdx];
-  const activeEra = TIMELINE_ERAS[eraIdx];
+    const activeSlide = HERO_SLIDES[slideIdx] || HERO_SLIDES[0] || { img: '', alt: '', era: '', caption: '', targetRoute: '/', artworkSlug: '' };
+  const activeEra = TIMELINE_ERAS[eraIdx] || TIMELINE_ERAS[0] || { date: '', title: '', desc: '', route: '/' };
+
 
   const handleNewsletterSubmit = (e: React.FormEvent) => {
     e.preventDefault();
