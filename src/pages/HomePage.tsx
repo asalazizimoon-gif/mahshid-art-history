@@ -123,9 +123,11 @@ export function HomePage() {
           >
             <div className="md:col-span-5 h-64 md:h-auto overflow-hidden">
               <ArtworkImage
-                src={STITCH_ASSETS.sheikhLotfollah.url}
-                alt={STITCH_ASSETS.sheikhLotfollah.alt}
-                fallbackTitle="هنر ایران"
+                                src={STITCH_ASSETS?.sheikhLotfollah?.url || ''}
+                alt={STITCH_ASSETS?.sheikhLotfollah?.alt || 'هنر ایران'}
+
+                
+       fallbackTitle="هنر ایران"
                 className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
               />
             </div>
@@ -156,8 +158,10 @@ export function HomePage() {
           >
             <div className="md:col-span-5 h-64 md:h-auto overflow-hidden">
               <ArtworkImage
-                src={STITCH_ASSETS.renaissanceTemperaCard.url}
-                alt={STITCH_ASSETS.renaissanceTemperaCard.alt}
+                             src={STITCH_ASSETS?.renaissanceTemperaCard?.url || ''}
+
+                             alt={STITCH_ASSETS?.renaissanceTemperaCard?.alt || 'هنر جهان'}
+
                 fallbackTitle="هنر جهان"
                 className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
               />
@@ -260,8 +264,10 @@ export function HomePage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
           <div className="lg:col-span-7 rounded-md overflow-hidden border border-light-outline dark:border-dark-outline bg-light-surface-card dark:bg-dark-surface-card">
             <ArtworkImage
-              src={STITCH_ASSETS.heratMiniature.url}
-              alt={STITCH_ASSETS.heratMiniature.alt}
+                         src={STITCH_ASSETS?.heratMiniature?.url || ''}
+
+                         alt={STITCH_ASSETS?.heratMiniature?.alt || 'مجلس بزم درباری در مکتب هرات'}
+
               fallbackTitle="مجلس بزم درباری در مکتب هرات"
               className="w-full h-[360px] sm:h-[420px] object-cover"
             />
