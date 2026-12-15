@@ -21,7 +21,11 @@ import {
 import { LegalPage } from './pages/LegalPage';
 import { ARTICLES, ARTWORKS, IRAN_PERIODS, WORLD_PERIODS } from './data/encyclopedia';
 
-const WORLD_PERIOD_SLUGS = new Set(WORLD_PERIODS.map((p) => p.slug));
+const WORLD_PERIOD_SLUGS = new Set(
+  (Array.isArray(WORLD_PERIODS) ? WORLD_PERIODS : [])
+    .map((p) => p?.slug)
+    .filter((slug): slug is string => Boolean(slug))
+);
 
 const IRAN_SLUG_ALIASES: Record<string, string> = {
   'sheikh-lotfollah': 'safavid',
