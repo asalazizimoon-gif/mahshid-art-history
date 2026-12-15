@@ -16,3 +16,4 @@ export const HERO_SLIDES: EncyclopediaEntry[] = [];
 export const MEDIUM_CATEGORIES: EncyclopediaEntry[] = [];
 export const TIMELINE_ERAS: EncyclopediaEntry[] = [];
 export const GLOSSARY_TERMS: EncyclopediaEntry[] = [];
+export const WORLD_CHAPTERS_LIST: EncyclopediaEntry[] = [];
