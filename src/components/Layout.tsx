@@ -110,8 +110,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
               className="flex items-center gap-gutter-md shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary"
             >
               <img
-                src={STITCH_ASSETS.logo.url}
-                alt={STITCH_ASSETS.logo.alt}
+                src={STITCH_ASSETS?.logo?.url || ''}
+                alt={STITCH_ASSETS?.logo?.alt || 'تاریخ هنر مهشید'}
                 referrerPolicy="no-referrer"
                 className="h-11 sm:h-12 w-auto object-contain rounded-sm"
               />
@@ -230,8 +230,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
           <aside className="relative z-10 w-80 max-w-[85vw] bg-light-surface dark:bg-dark-surface border-l border-light-outline dark:border-dark-outline h-full flex flex-col p-6 overflow-y-auto">
             <div className="flex items-center justify-between pb-4 border-b border-light-outline dark:border-dark-outline">
               <img
-                src={STITCH_ASSETS.logo.url}
-                alt={STITCH_ASSETS.logo.alt}
+                src={STITCH_ASSETS?.logo?.url || ''}
+                alt={STITCH_ASSETS?.logo?.alt || 'تاریخ هنر مهشید'}
                 referrerPolicy="no-referrer"
                 className="h-10 w-auto object-contain rounded-sm"
               />
@@ -321,7 +321,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           <div className="md:col-span-4 flex flex-col gap-gutter-md">
             <AppLink to="/" className="self-start">
               <img
-                src={STITCH_ASSETS.logo.url}
+                src={STITCH_ASSETS?.logo?.url || ''}
                 alt="تاریخ هنر مهشید"
                 referrerPolicy="no-referrer"
                 className="h-14 w-auto object-contain rounded-sm"
